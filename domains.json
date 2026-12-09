@@ -1,0 +1,1 @@
+{"updated_at":"2026-12-09","notice":"如页面未能自动跳转，请点击下方任一可用入口。建议收藏本页作为永久入口。","entries":[{"name":"线路一（Cloudflare Pages）","url":"https://cttctt.pages.dev","probe":"/logo.png"},{"name":"线路二（备用直连）","url":"https://sub.cttctt.com","probe":"/logo.png"},{"name":"线路三（主域名，开启代理可用）","url":"https://cttctt.com","probe":"/logo.png"}]}
