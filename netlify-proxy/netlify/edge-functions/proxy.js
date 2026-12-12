@@ -2,6 +2,7 @@ const DEFAULT_UPSTREAM = "https://sub.cttctt.com";
 
 const HOP_BY_HOP = new Set([
   "connection",
+  "accept-encoding",
   "keep-alive",
   "proxy-authenticate",
   "proxy-authorization",
