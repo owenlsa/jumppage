@@ -37,6 +37,7 @@ export default async function handler(request) {
   const upstreamUrl = new URL(upstreamBase);
   const reqUrl = new URL(request.url);
   const proxyOrigin = reqUrl.origin;
+  if (!reqUrl.pathname.startsWith("/api/v1/client/subscribe") && !reqUrl.pathname.startsWith("/s/")) return new Response("Not Found", { status: 404, headers: { "content-type": "text/plain; charset=utf-8", "x-robots-tag": "noindex, nofollow" } });
 
   const targetUrl = new URL(reqUrl.pathname + reqUrl.search, upstreamUrl.origin);
 
